@@ -1,0 +1,9 @@
+{
+  "RAZORPAY_KEY_ID": "rzp_live_REPLACE_ME",
+  "ZYN_PRIVACY_URL": "https://REPLACE-ME/privacy.html",
+  "ZYN_TERMS_URL": "https://REPLACE-ME/terms.html",
+  "ZYN_DELETE_ACCOUNT_URL": "https://REPLACE-ME/delete-account.html",
+  "ZYN_GRIEVANCE_NAME": "REPLACE ME (Grievance Officer)",
+  "ZYN_GRIEVANCE_EMAIL": "grievance@REPLACE-ME",
+  "ZYN_COMPANY_ADDRESS": "REPLACE ME, full registered address, PIN"
+}
